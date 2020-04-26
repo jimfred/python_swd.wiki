@@ -2,9 +2,7 @@
 <details> 
 https://www.urlencoder.org/
 digraph G {
-    size ="4,4";
-    a [shape=box, color=blue]
-    b [shape=box, color=red]
-   a->b->c->d;
+    node [shape=box margin=0.1];
+   "Python App"->"pyOCD Library"->"USB"->"ST-Link"->"Target MicroController";
   }
 </details>
