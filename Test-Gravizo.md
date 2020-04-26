@@ -1,4 +1,4 @@
-![Alt text](https://g.gravizo.com/source/custom_mark10?https%3A%2F%2Fgithub.com%2Fjimfred%2Fpython_swd%2Fwiki%2FTest-Gravizo%0A)
+![Alt text](https://g.gravizo.com/source/custom_mark10?https%3A%2F%2Fgithub.com%2Fjimfred%2Fpython_swd%2Fwiki%2FTest-Gravizo)
 <details> 
 <summary></summary>
 custom_mark10
