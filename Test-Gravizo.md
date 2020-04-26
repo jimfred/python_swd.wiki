@@ -5,7 +5,7 @@ custom_mark10
   digraph G {
     size ="40,40";
     main [shape=box];
-    main -> parse [weight=8];
+    main->parse [weight=8];
     parse -> execute;
     main -> init [style=dotted];
     main -> cleanup;
