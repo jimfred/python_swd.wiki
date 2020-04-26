@@ -4,14 +4,7 @@ Firmware debuggers have nice capabilities to inspect and modify variables in fir
 
 These capabilities are available to Python apps which is handy for building test applications without adding code to the firmware. Examples here leverage libraries like pyOCD.
 
-![Alt text](https://g.gravizo.com/svg?digraph%20G%20%7B%0A%20%20%20%20node%20%5Bshape%3Dbox%20margin%3D0.1%5D%3B%0A%20%20%20%22Python%20App%22-%3E%22pyOCD%20Library%22-%3E%22USB%20%2F%20ST-Link%22-%3E%22Target%20MicroController%22%3B%0A%20%20%7D)
-<!--
-https://www.urlencoder.org/
-digraph G {
-    node [shape=box margin=0.1];
-   "Python App"->"pyOCD Library"->"USB / ST-Link"->"Target MicroController";
-  }
--->
+![Graviz Diagram](https://g.gravizo.com/svg?digraph%20G%20%7B%0A%20%20%20%20node%20%5Bshape%3Dbox%20margin%3D0.1%5D%3B%0A%20%20%20%22Python%20App%22-%3E%22pyOCD%20Library%22-%3E%22USB%20%2F%20ST-Link%22-%3E%22Target%20MicroController%22%3B%0A%20%20%7D)
 
 This is inspired by apps like:
 * ST's [CubeMonitor](https://www.st.com/en/development-tools/stm32cubemonitor.html)
