@@ -1,4 +1,4 @@
-![Alt text](https://g.gravizo.com/svg?digraph%20G%20%7B%0A%20%20%20%20node%20%5Bshape%3Dbox%20gap%3D0.1%5D%3B%0A%20%20%20%20%22a%20a%20a%22%20%5Bcolor%3Dblue%5D%0A%20%20%20%20b%20%5Bcolor%3Dred%5D%0A%20%20%20%22a%20a%20a%22-%3Eb-%3Ec-%3Ed%3B%0A%20%20%7D)
+![Alt text](https://g.gravizo.com/svg?digraph%20G%20%7B%0A%20%20%20%20node%20%5Bshape%3Dbox%20margin%3D0.1%5D%3B%0A%20%20%20%22Python%20App%22-%3E%22pyOCD%20Library%22-%3E%22USB%22-%3E%22ST-Link%22-%3E%22Target%20MicroController%22%3B%0A%20%20%7D)
 <details> 
 https://www.urlencoder.org/
 digraph G {
