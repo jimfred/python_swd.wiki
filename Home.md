@@ -16,6 +16,6 @@ But, unlike these apps, a Python interface allows more capabilities, like automa
 The examples here are typically based on STM32 microcontrollers using ST's tool suite like CubeMX, CubeIDE, and use SWD (ST-Link) to access 'live-watch' data over USB.
 
 * [pyocd](https://github.com/jimfred/python_swd/tree/master/pyocd) - directory has examples based on pyOCD for the debug interface and .elf parser.
-  * pyOCD_read_uwTicks.py - trivial console app that reads uwTicks from firmware
-  * tkgui_read_usTicks.py - Similar to pyOCD_read_uwTicks.py but uses a tk gui. Also can clear uwTicks.
+  * [pyOCD_read_uwTicks.py](https://github.com/jimfred/python_swd/blob/master/pyocd/pyOCD_read_uwTicks.py) - trivial console app that reads uwTicks from firmware
+  * [tkgui_read_usTicks.py](https://github.com/jimfred/python_swd/blob/master/pyocd/tkgui_read_usTicks.py) - Similar to pyOCD_read_uwTicks.py but uses a tk gui. Also can clear uwTicks.
 
