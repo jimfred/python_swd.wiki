@@ -3,7 +3,8 @@ Firmware debuggers have nice capabilities to inspect and modify variables in fir
 This is inspired by apps like:
 * ST's [CubeMonitor](https://www.st.com/en/development-tools/stm32cubemonitor.html)
 * ST's older [STM Studio](https://www.st.com/en/development-tools/stm-studio-stm32.html)
-* or TI's [GUI Composer](https://processors.wiki.ti.com/index.php/Category:GUI_Composer)
+* TI's [GUI Composer](https://processors.wiki.ti.com/index.php/Category:GUI_Composer)
+
 But, unlike these apps, a Python interface allows more capabilities, like automated testing, firmware download/update and all this without burdening embedded firmware with additional code.
 
 The examples here are typically based on STM32 microcontrollers using ST's tool suite like CubeMX, CubeIDE, and use SWD (ST-Link) to access 'live-watch' data over USB.
