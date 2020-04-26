@@ -1,6 +1,6 @@
 
 
-![Alt text](https://g.gravizo.com/source/_custom_mark_?https%3A%2F%2Fgithub.com%2Fjimfred%2Fpython_swd%2Fwiki%2FTest-Gravizo)
+<img src=https://g.gravizo.com/source/_custom_mark_?https%3A%2F%2Fgithub.com%2Fjimfred%2Fpython_swd%2Fwiki%2FTest-Gravizo>
 
 <details> 
 <summary></summary>
