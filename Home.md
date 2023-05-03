@@ -1,3 +1,5 @@
+Use your Python app to create a customized live-watch window for your firmware by talking over SWD.
+
 Firmware debuggers have nice capabilities to inspect and modify variables in firmware. Some debuggers have 'live-watch' windows for variable access without pausing or stopping firmware. 
 
 ![Live-Watch Window in STM32CubeIDE](http://drive.google.com/uc?export=view&id=1szTwBeB_NGyjrpDrp0fq513O5JTupXT6)
